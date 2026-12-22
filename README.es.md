@@ -60,14 +60,18 @@ predeterminado de antes: `INEMAIMG_HOST`, `INEMAIMG_MODEL`, `GROQ_ENV_PATH`, doc
 `.env.example` del bot. La prueba que detecta regresiones es que
 `git grep /home/ -- .` dé cero resultados en archivos versionados.
 
-## Las imágenes: GPU aquí, API afuera
+## Transcripción e imágenes: lo que elija el panel
 
-`scripts/gen-imagem.py` se comunica con más de un proveedor. **El valor predeterminado no cambió**:
-quien lo ejecuta en casa sigue usando la GPU local, sin configurar nada:
+Desde el 22/12/2026, `scripts/transcribe-groq.sh` (el nombre es antiguo) y `scripts/gen-imagem.py` siguen
+`~/.config/inema/modelos.env`: `INEMA_TRANSCRICAO_MOTOR`/`_MODELO` e `INEMA_IMAGEM_MOTOR`, cada uno con su
+`_RESERVA` (respaldo). Respaldo vacío = si falla, se detiene y avisa. Sin ese archivo (VPS), vale lo de antes:
+transcripción en Groq e imagen en inemaimg, o lo que diga `IMG_PROVEDOR`. Si `IMG_PROVEDOR` está definido, vence al
+panel y no usa respaldo.
 
-| `IMG_PROVEDOR` | quién genera | costo | seed |
+| Proveedor de imagen | quién genera | costo | seed |
 |---|---|---|---|
-| `inemaimg` *(default)* | la GPU local, `flux2-klein` | cero | **respetada** |
+| `codex` | Codex `image_gen` | cuota de la suscripción | **no existe** |
+| `inemaimg` *(sin modelos.env)* | la GPU local, `flux2-klein` | cero | **respetada** |
 | `agnes` | API de Agnes AI, `agnes-image-2.1-flash` | **US$ 0**, ~10 s/imagen | **no existe** |
 | `kie`, `fal` | — | — | **no implementados**: el script los rechaza en vez de simular que funcionan |
 

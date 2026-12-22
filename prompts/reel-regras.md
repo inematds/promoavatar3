@@ -66,6 +66,8 @@ da tela**.
   dois públicos do mesmo assunto saem **gêmeos de composição** (medido: mudou a
   pessoa, não a cena — mesmo enquadramento, mesmo HUD, mesmo gráfico no mesmo
   canto). O `--seed-key` mantém o determinismo e dá composição própria a cada um.
+- **Quem gera a imagem é o painel** (`INEMA_IMAGEM_MOTOR`, hoje Codex). `--seed-key` e as duas regras abaixo só valem no
+  inemaimg; mande a chave do mesmo jeito.
 - **NÃO mexa em `--steps`.** O flux2-klein é *step-distilled*; a doc do inemaimg
   diz "piora acima de 4". Testado e descartado.
 - **NÃO troque para `flux2-dev`.** Não sobe nesta máquina de propósito; o erro
