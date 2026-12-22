@@ -60,14 +60,18 @@ inemaimg, the Groq key) became environment variables with the same defaults as b
 `.env.example`. The regression check is for `git grep /home/ -- .` to return zero in
 version-controlled files.
 
-## Images: GPU here, API elsewhere
+## Transcription and images: whatever the panel selects
 
-`scripts/gen-imagem.py` talks to more than one provider. **The default has not changed**—
-anyone running it at home still uses the local GPU without configuring anything:
+Since 2026-12-22, `scripts/transcribe-groq.sh` (the name is old) and `scripts/gen-imagem.py` follow
+`~/.config/inema/modelos.env`: `INEMA_TRANSCRICAO_MOTOR`/`_MODELO` and `INEMA_IMAGEM_MOTOR`, each with its own
+`_RESERVA` (fallback). An empty fallback means the job stops and reports the failure. Without that file (VPS), the
+previous behavior applies: transcription on Groq and images on inemaimg, or whatever `IMG_PROVEDOR` says. When
+`IMG_PROVEDOR` is set, it overrides the panel and uses no fallback.
 
-| `IMG_PROVEDOR` | generator | cost | seed |
+| Image provider | generator | cost | seed |
 |---|---|---|---|
-| `inemaimg` *(default)* | local GPU, `flux2-klein` | zero | **respected** |
+| `codex` | Codex `image_gen` | subscription quota | **not available** |
+| `inemaimg` *(without modelos.env)* | local GPU, `flux2-klein` | zero | **respected** |
 | `agnes` | Agnes AI API, `agnes-image-2.1-flash` | **US$ 0**, ~10 s/image | **not available** |
 | `kie`, `fal` | — | — | **not implemented**: the script refuses instead of pretending |
 
