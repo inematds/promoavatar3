@@ -4,152 +4,152 @@
   "versao_def": 1,
   "alvos": {
     "pessoacomum-alc": {
-      "canal": "lives2",
+      "canal": "lives3",
       "gatilho": "Você usa IA do jeito preguiçoso; dá pra fazer muito melhor com truques simples.",
       "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NÃO use CTA comercial e NÃO cite o inema.club na FALA."
     },
     "pessoacomum-aut": {
-      "canal": "lives2",
+      "canal": "lives3",
       "gatilho": "Você usa IA do jeito preguiçoso; dá pra fazer muito melhor com truques simples.",
       "fecho": "AUTORIDADE — feche com o princípio do roteiro mais um convite a salvar, seguir ou testar. A marca pode aparecer de leve na FALA."
     },
     "pessoacomum-pro": {
-      "canal": "lives2",
+      "canal": "lives3",
       "gatilho": "Você usa IA do jeito preguiçoso; dá pra fazer muito melhor com truques simples.",
       "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
     },
     "jovens-alc": {
-      "canal": "lives22",
+      "canal": "lives11",
       "gatilho": "Você pode começar uma profissão que ainda está nascendo.",
       "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NÃO use CTA comercial e NÃO cite o inema.club na FALA."
     },
     "jovens-aut": {
-      "canal": "lives22",
+      "canal": "lives11",
       "gatilho": "Você pode começar uma profissão que ainda está nascendo.",
       "fecho": "AUTORIDADE — feche com o princípio do roteiro mais um convite a salvar, seguir ou testar. A marca pode aparecer de leve na FALA."
     },
     "jovens-pro": {
-      "canal": "lives22",
+      "canal": "lives11",
       "gatilho": "Você pode começar uma profissão que ainda está nascendo.",
       "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
     },
     "profissionais-alc": {
-      "canal": "lives23",
+      "canal": "lives12",
       "gatilho": "Não abandone sua profissão. Aprenda a ampliá-la com IA.",
       "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NÃO use CTA comercial e NÃO cite o inema.club na FALA."
     },
     "profissionais-aut": {
-      "canal": "lives23",
+      "canal": "lives12",
       "gatilho": "Não abandone sua profissão. Aprenda a ampliá-la com IA.",
       "fecho": "AUTORIDADE — feche com o princípio do roteiro mais um convite a salvar, seguir ou testar. A marca pode aparecer de leve na FALA."
     },
     "profissionais-pro": {
-      "canal": "lives23",
+      "canal": "lives12",
       "gatilho": "Não abandone sua profissão. Aprenda a ampliá-la com IA.",
       "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
     },
     "mulheres-alc": {
-      "canal": "lives4",
+      "canal": "lives31",
       "gatilho": "Use a IA para conquistar autonomia, produtividade e novas oportunidades.",
       "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NÃO use CTA comercial e NÃO cite o inema.club na FALA."
     },
     "mulheres-aut": {
-      "canal": "lives4",
+      "canal": "lives31",
       "gatilho": "Use a IA para conquistar autonomia, produtividade e novas oportunidades.",
       "fecho": "AUTORIDADE — feche com o princípio do roteiro mais um convite a salvar, seguir ou testar. A marca pode aparecer de leve na FALA."
     },
     "mulheres-pro": {
-      "canal": "lives4",
+      "canal": "lives31",
       "gatilho": "Use a IA para conquistar autonomia, produtividade e novas oportunidades.",
       "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
     },
     "empreendedores-alc": {
-      "canal": "lives24",
+      "canal": "lives12",
       "gatilho": "Transforme IA em redução de custos, vendas e novos negócios.",
       "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NÃO use CTA comercial e NÃO cite o inema.club na FALA."
     },
     "empreendedores-aut": {
-      "canal": "lives24",
+      "canal": "lives12",
       "gatilho": "Transforme IA em redução de custos, vendas e novos negócios.",
       "fecho": "AUTORIDADE — feche com o princípio do roteiro mais um convite a salvar, seguir ou testar. A marca pode aparecer de leve na FALA."
     },
     "empreendedores-pro": {
-      "canal": "lives24",
+      "canal": "lives12",
       "gatilho": "Transforme IA em redução de custos, vendas e novos negócios.",
       "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
     },
     "tecnicos-alc": {
-      "canal": "lives6",
+      "canal": "lives4",
       "gatilho": "Pare de apenas testar ferramentas. Aprenda a construir sistemas e agentes.",
       "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NÃO use CTA comercial e NÃO cite o inema.club na FALA."
     },
     "tecnicos-aut": {
-      "canal": "lives6",
+      "canal": "lives4",
       "gatilho": "Pare de apenas testar ferramentas. Aprenda a construir sistemas e agentes.",
       "fecho": "AUTORIDADE — feche com o princípio do roteiro mais um convite a salvar, seguir ou testar. A marca pode aparecer de leve na FALA."
     },
     "tecnicos-pro": {
-      "canal": "lives6",
+      "canal": "lives4",
       "gatilho": "Pare de apenas testar ferramentas. Aprenda a construir sistemas e agentes.",
       "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
     },
     "40mais-alc": {
-      "canal": "lives7",
+      "canal": "lives9",
       "gatilho": "O mercado está tratando sua experiência como custo. A IA a transforma de novo em vantagem.",
       "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NÃO use CTA comercial e NÃO cite o inema.club na FALA."
     },
     "40mais-aut": {
-      "canal": "lives7",
+      "canal": "lives9",
       "gatilho": "O mercado está tratando sua experiência como custo. A IA a transforma de novo em vantagem.",
       "fecho": "AUTORIDADE — feche com o princípio do roteiro mais um convite a salvar, seguir ou testar. A marca pode aparecer de leve na FALA."
     },
     "40mais-pro": {
-      "canal": "lives7",
+      "canal": "lives9",
       "gatilho": "O mercado está tratando sua experiência como custo. A IA a transforma de novo em vantagem.",
       "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
     },
     "60mais-alc": {
-      "canal": "lives8",
+      "canal": "lives9",
       "gatilho": "A IA pode transformar sua experiência de vida em conhecimento, renda e propósito.",
       "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NÃO use CTA comercial e NÃO cite o inema.club na FALA."
     },
     "60mais-aut": {
-      "canal": "lives8",
+      "canal": "lives9",
       "gatilho": "A IA pode transformar sua experiência de vida em conhecimento, renda e propósito.",
       "fecho": "AUTORIDADE — feche com o princípio do roteiro mais um convite a salvar, seguir ou testar. A marca pode aparecer de leve na FALA."
     },
     "60mais-pro": {
-      "canal": "lives8",
+      "canal": "lives9",
       "gatilho": "A IA pode transformar sua experiência de vida em conhecimento, renda e propósito.",
       "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
     },
     "educadores-alc": {
-      "canal": "lives9",
+      "canal": "lives31",
       "gatilho": "Você não vai ser substituído pela IA — mas pode ser o professor que ensina com ela.",
       "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NÃO use CTA comercial e NÃO cite o inema.club na FALA."
     },
     "educadores-aut": {
-      "canal": "lives9",
+      "canal": "lives31",
       "gatilho": "Você não vai ser substituído pela IA — mas pode ser o professor que ensina com ela.",
       "fecho": "AUTORIDADE — feche com o princípio do roteiro mais um convite a salvar, seguir ou testar. A marca pode aparecer de leve na FALA."
     },
     "educadores-pro": {
-      "canal": "lives9",
+      "canal": "lives31",
       "gatilho": "Você não vai ser substituído pela IA — mas pode ser o professor que ensina com ela.",
       "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
     },
     "criadores-alc": {
-      "canal": "lives11",
+      "canal": "lives22",
       "gatilho": "Pare de pagar ferramenta cara. Monte sua própria fábrica de conteúdo com IA.",
       "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NÃO use CTA comercial e NÃO cite o inema.club na FALA."
     },
     "criadores-aut": {
-      "canal": "lives11",
+      "canal": "lives22",
       "gatilho": "Pare de pagar ferramenta cara. Monte sua própria fábrica de conteúdo com IA.",
       "fecho": "AUTORIDADE — feche com o princípio do roteiro mais um convite a salvar, seguir ou testar. A marca pode aparecer de leve na FALA."
     },
     "criadores-pro": {
-      "canal": "lives11",
+      "canal": "lives22",
       "gatilho": "Pare de pagar ferramenta cara. Monte sua própria fábrica de conteúdo com IA.",
       "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
     },
@@ -181,6 +181,36 @@
     "familia-pro": {
       "canal": "lives31",
       "gatilho": "As formações de hoje não preparam seu filho para o mundo que vem — você pode formá-lo para o próximo momento da IA.",
+      "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
+    },
+    "operadores-alc": {
+      "canal": "lives7",
+      "gatilho": "Seu agente trabalha sozinho. Quem confere o que ele fez?",
+      "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NÃO use CTA comercial e NÃO cite o inema.club na FALA."
+    },
+    "operadores-aut": {
+      "canal": "lives7",
+      "gatilho": "Seu agente trabalha sozinho. Quem confere o que ele fez?",
+      "fecho": "AUTORIDADE — feche com o princípio do roteiro mais um convite a salvar, seguir ou testar. A marca pode aparecer de leve na FALA."
+    },
+    "operadores-pro": {
+      "canal": "lives7",
+      "gatilho": "Seu agente trabalha sozinho. Quem confere o que ele fez?",
+      "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
+    },
+    "construtores-alc": {
+      "canal": "lives8",
+      "gatilho": "Sua ideia não precisa esperar um programador.",
+      "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NÃO use CTA comercial e NÃO cite o inema.club na FALA."
+    },
+    "construtores-aut": {
+      "canal": "lives8",
+      "gatilho": "Sua ideia não precisa esperar um programador.",
+      "fecho": "AUTORIDADE — feche com o princípio do roteiro mais um convite a salvar, seguir ou testar. A marca pode aparecer de leve na FALA."
+    },
+    "construtores-pro": {
+      "canal": "lives8",
+      "gatilho": "Sua ideia não precisa esperar um programador.",
       "fecho": "PROMOCIONAL — este é o vídeo de conversão: use o CTA comercial completo."
     }
   },

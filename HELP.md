@@ -35,22 +35,23 @@ com /status C#7; o bot recusa referência com prefixo trocado.
 
 Ordem de publicação recomendada: alcance → autoridade → promocional.
 
-## ALVOS — os 36 e como filtrar
+## ALVOS — os 42 e como filtrar
 
-São 36: os 12 públicos × 3 tipos, escritos <publico>-<tipo>
-(jovens-alc, mulheres-pro, 40mais-aut…). O canal e o gatilho são do
-PÚBLICO — os três tipos de um público dividem os dois e caem no mesmo
-livesN.
+São 42: os 14 públicos × 3 tipos, escritos <publico>-<tipo>
+(jovens-alc, mulheres-pro, 40mais-aut…). O gatilho é do PÚBLICO. O canal
+fica em cada alvo; hoje os três tipos de um público caem no mesmo livesN.
+Quem é cada público: docs/publicos.md do repo promoavatar.
 
-Os 36 estão declarados, mas rodar os 36 de uma vez são 36 avatares e 36
+Os 42 estão declarados, mas rodar os 42 de uma vez são 42 avatares e 42
 renders. O normal é filtrar:
 
   /promoavatar3 <assunto> | alvos=jovens-alc,jovens-aut,jovens-pro
 
-Os 12 públicos:
+Os 14 públicos:
 
   pessoacomum jovens profissionais mulheres empreendedores tecnicos
   40mais 60mais educadores criadores recolocacao familia
+  operadores construtores
 
 ## VARIANTES de texto (o campo | prompt=)
 
@@ -112,7 +113,7 @@ O | estudio clona o TEMPLATE-AVATAR e herda cenário, avatar, voz e motor
 ~50s por público, zero falha, zero token. As outras duas rotas montam o
 vídeo SEM template (mesmo rosto e voz, cenário diferente).
 
-Com 36 alvos são 36 avatares em série (~31 min) e depois a fila do
+Com 42 alvos são 42 avatares em série (~36 min) e depois a fila do
 HeyGen. Filtre com | alvos= na primeira vez.
 
 ## TITULO no estúdio — o contrato
