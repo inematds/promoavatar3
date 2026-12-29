@@ -34,8 +34,10 @@ linguagem, o exemplo e a promessa mudam por público**.
 | `criadores` | Criadores de conteúdo | Ferramenta cara demais para o retorno; ritmo de postagem que esgota; ver canal menor crescer mais rápido usando IA. | Pare de pagar ferramenta cara. Monte sua própria fábrica de conteúdo com IA. |
 | `recolocacao` | Recolocação / transição de carreira | Currículo ignorado; vaga pedindo o que não tem; a renda acabando enquanto a resposta não vem. | Perdeu o emprego ou quer mudar de área? A IA pode ser o atalho do seu recomeço. |
 | `familia` | Pais/família com visão de futuro (formar os filhos) | A escola prepara o filho para o mundo de ontem; medo de ele escolher uma carreira que vai sumir; não saber como orientar. | As formações de hoje não preparam seu filho para o mundo que vem; você (pai/mãe com visão) pode formá-lo em tecnologia, comportamento, gestão e atitude para o próximo momento da IA. |
+| `operadores` | Quem opera agentes | Deixa agentes e rotinas de IA rodando e só descobre o erro depois; o agente diz "pronto" sem ter feito; perde o dia conferindo se foi feito mesmo. | Seu agente trabalha sozinho. Quem confere o que ele fez? |
+| `construtores` | Quem constrói sem programar | Ideia de site, app ou ferramenta parada por não saber programar; a IA entrega algo que quebra ou tem cara de genérico; desiste no meio ou fica dependendo de alguém. | Sua ideia não precisa esperar um programador. |
 
-(11 slugs porque `pessoacomum` é o público base além dos 10 segmentados; "todos" = todos os slugs.)
+(14 slugs; "todos" = todos os slugs. Explicação de cada público: `docs/publicos.md` do repo promoavatar.)
 
 ## Fórmula obrigatória de cada versão
 

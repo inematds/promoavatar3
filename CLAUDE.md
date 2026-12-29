@@ -75,7 +75,7 @@ Se você acrescentar um alvo, ele precisa de `canal`, `gatilho` **e** `fecho`.
 
 ## Onde vive o quê
 
-- `flow.json` — os 36 alvos (12 públicos × 3 tipos) e as 3 fases;
+- `flow.json` — os 42 alvos (14 públicos × 3 tipos) e as 3 fases;
 - `prompts/fase1-3versoes.md` — o prompt da fase de texto, congelado a cada
   fluxo criado (editar aqui só afeta fluxos NOVOS);
 - `textos/C<N>/` — os roteiros gerados, um por alvo, mais o

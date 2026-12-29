@@ -82,7 +82,7 @@ sistema rodando, exemplo cotidiano. Isso alimenta a linha PROVA das
 SOBREPOSIÇÕES.
 
 Se você não consegue escrever os quatro, o problema é o assunto — declare o
-`ERRO:` e pare. Não escreva 36 roteiros em cima de uma tese vaga.
+`ERRO:` e pare. Não escreva dezenas de roteiros em cima de uma tese vaga.
 
 ## QUANDO O ASSUNTO FOR UM MANIFESTO (é o caso desta variante)
 
